@@ -1,4 +1,6 @@
 # Pacman
+**config location**: /etc/pacman.conf  
+**mirrorlist location**: /etc/pacman.d
 
 #### Installing packages or groups: 
 `pacman -S <package name 1> <package name 2>`
@@ -9,7 +11,12 @@
 #### To remove all unneeded dependencies
 `pacman -Rs <package names ...>` 
 
+#### Removing orphan packages
+`pacman -Rns $(pacman -Qtdq)` 
+
 ### Updating
+`checkupdates`  
+
 #### To update a single package
 `pacman -Su`
 
@@ -31,4 +38,12 @@ or
 #### To remove old packages that are not installed
 `pacman -Sc`  
 or to clean cache completely  
-`pacman -Scc`
+`pacman -Scc`  
+or  
+`paccache -r`- removes all but three last package version
+
+## AUR
+1. make dir
+1. download with wget
+1. extract with tar
+1. `makepkg -srî` - builds and installs package and removes dependencies after successful installation
