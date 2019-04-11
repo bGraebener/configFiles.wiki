@@ -17,15 +17,18 @@
 `pacman -Syu`
 
 ### Searching for packages
-`pacman -Ss <package names ...>
-or
-`pacman -Ss <regexp>
+>for remote repositories use -S  
+for local packages use -Q
 
-get more info
-`pacman -Si <package name>`
+`pacman -[SQ]s <package names ...>`  
+or  
+`pacman -[SQ]s <regexp>`
+
+#### get more info
+`pacman -[SQ]i <package name>`
 
 ### Cleaning the cache
 #### To remove old packages that are not installed
-`pacman -Sc` 
-or to clean cache completely
+`pacman -Sc`  
+or to clean cache completely  
 `pacman -Scc`
