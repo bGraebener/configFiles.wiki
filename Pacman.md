@@ -11,7 +11,7 @@
 
 ### Updating
 #### To update a single package
-`pacman -Su 
+`pacman -Su`
 
 #### To update all packages and repo info
 `pacman -Syu`
