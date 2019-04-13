@@ -6,3 +6,4 @@
 
 ### List free space
 df -Th
+free -h
