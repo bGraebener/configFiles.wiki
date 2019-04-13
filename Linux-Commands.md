@@ -3,3 +3,6 @@
 ### List devices
 `lsblk` - lists block devices  
 `lsusb` - lists usb devices
+
+### List free space
+df -Th
