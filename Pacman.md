@@ -2,26 +2,19 @@
 **config location**: /etc/pacman.conf  
 **mirrorlist location**: /etc/pacman.d
 
-#### Installing packages or groups: 
-`pacman -S <package name 1> <package name 2>`
+#### 
+`pacman -S <package name 1> <package name 2>` - install packages or groups  
 
-#### Removing packages:
-`pacman -R <package name 1> <package name 2>`
+`pacman -R <package name 1> <package name 2>` - removes packages  
+`pacman -Rs <package names ...>` - removes packages and unneeded dependencies   
 
-#### To remove all unneeded dependencies
-`pacman -Rs <package names ...>` 
+`pacman -Rns $(pacman -Qtdq)` - removes orphaned packages  
 
-#### Removing orphan packages
-`pacman -Rns $(pacman -Qtdq)` 
+`checkupdates` - check for updates  
 
-### Updating
-`checkupdates`  
+`pacman -Su` - updates a single package
 
-#### To update a single package
-`pacman -Su`
-
-#### To update all packages and repo info
-`pacman -Syu`
+`pacman -Syu` - complete system update
 
 ### Searching for packages
 >for remote repositories use -S  
@@ -31,10 +24,8 @@ for local packages use -Q
 or  
 `pacman -[SQ]s <regexp>`
 
-#### get more info
-`pacman -[SQ]i <package name>`
+`pacman -[SQ]i <package name>` - get package info
 
-### Cleaning the cache
 #### To remove old packages that are not installed
 `pacman -Sc`  
 or to clean cache completely  
