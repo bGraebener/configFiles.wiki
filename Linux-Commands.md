@@ -1,5 +1,3 @@
-# Linux Commands
-
 ### List devices
 `lsblk` - lists block devices  
 `lsusb` - lists usb devices
@@ -8,5 +6,4 @@
 `df -Th`  
 `free -h` 
 
-### Edit sudoers file
-`visudo`  
+`visudo` - edit sudoers file  
