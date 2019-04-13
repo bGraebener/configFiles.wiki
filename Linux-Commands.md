@@ -5,5 +5,5 @@
 `lsusb` - lists usb devices
 
 ### List free space
-df -Th
-free -h
+`df -Th`  
+`free -h` 
