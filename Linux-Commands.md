@@ -7,3 +7,5 @@
 `free -h` 
 
 `visudo` - edit sudoers file  
+
+`feh --bg-scale /path/to/image.file` - change desktop background  
