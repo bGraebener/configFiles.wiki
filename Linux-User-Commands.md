@@ -13,3 +13,8 @@
 `groups` - list current users groups   
 `groupadd <groupname>` - add a new group   
 `groupdel <groupname>` - removes a group  
+
+
+## Change ownership
+`chown <newowner> file` - changes the owner of the file  
+`chown <newowner>:<newgroup> file` - changes the owner and the group of the file
