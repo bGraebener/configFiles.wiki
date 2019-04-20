@@ -13,6 +13,3 @@
 `pushd <dirname>` - pushes a directory onto the stack  
 `popd <dirname>` - pops a directory off the stack
 
-### Change ownership
-`chown <newowner> file` - changes the owner of the file  
-`chown <newowner>:<newgroup> file` - changes the owner and the group of the file
