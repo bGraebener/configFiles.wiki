@@ -5,3 +5,10 @@
 
 ### Video with specific length
 `fmpeg -i input.avi -t 33 -c copy output.avi`
+
+### Concatenate videos
+create txt file with list of concat files in order  
+`file path/to/file`  
+`file path/to/nextfile` 
+
+`ffmpeg -f concat -i mylist.txt -c copy output.mp4`
