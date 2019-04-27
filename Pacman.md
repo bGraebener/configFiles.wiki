@@ -26,6 +26,8 @@ or
 
 `pacman -[SQ]i <package name>` - get package info
 
+`pacman -Qqe`- list all installed packages
+
 #### To remove old packages that are not installed
 `pacman -Sc`  
 or to clean cache completely  
