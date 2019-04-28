@@ -1,4 +1,3 @@
-# Pacman
 **config location**: /etc/pacman.conf  
 **mirrorlist location**: /etc/pacman.d
 
