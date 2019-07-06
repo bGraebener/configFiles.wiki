@@ -6,6 +6,7 @@
 
 `pacman -R <package name 1> <package name 2>` - removes packages  
 `pacman -Rs <package names ...>` - removes packages and unneeded dependencies   
+`pacman -Rcns <package names ...>` - removes with backup and configuration files  
 
 `pacman -Rns $(pacman -Qtdq)` - removes orphaned packages  
 
