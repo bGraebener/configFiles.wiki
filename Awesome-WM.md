@@ -5,7 +5,7 @@ global themes: /usr/share/awesome/themes
 local themes: ~/.config/awesome/themes  
 
 ## To auto start apps
-edit '~/.config/awesome/autorun.sh' 
+add app to end of `~/.config/awesome/autorun.sh`  
 
 ## Rename Tabs
 edit following entry:  
@@ -14,3 +14,6 @@ edit following entry:
 ## Add Shortcuts
 edit following entry:  
 `globalkeys = gears.table.join`  
+
+## Wallpaper
+add to `theme.wallpaper`in themes file  
