@@ -1,4 +1,6 @@
 # Youtube-dl Cheat Sheet
+https://github.com/ytdl-org/youtube-dl/blob/master/README.md#readme  
+https://www.ostechnix.com/youtube-dl-tutorial-with-examples-for-beginners/
 
 ### Youtube to mp3
 

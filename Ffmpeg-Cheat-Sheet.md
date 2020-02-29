@@ -1,4 +1,6 @@
 # Ffmpeg Commands
+https://ffmpeg.org/documentation.html  
+https://www.ostechnix.com/20-ffmpeg-commands-beginners/
 
 ### Resize videos
 
