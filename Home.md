@@ -1,6 +1,6 @@
 ## Contents
 
-***
+---
 
 1. [Ffmpeg Cheat Sheet](https://github.com/bGraebener/configFiles/wiki/Ffmpeg-Cheat-Sheet)
 1. [Youtube-dl Cheat Sheet](https://github.com/bGraebener/configFiles/wiki/Youtube-dl-Cheat-Sheet)
